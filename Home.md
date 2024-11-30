@@ -1,4 +1,4 @@
-## Tableau détaillé des tests pour chaque méthode de la classe Fraction.
+## Tableau détaillé des tests pour chaque méthode de la classe [Fraction](https://github.com/Yanstart/dev/blob/main/test/test_fraction.py).
 
 # Variables de test initialisées dans setUp
 | Variable | Valeur | Description |
